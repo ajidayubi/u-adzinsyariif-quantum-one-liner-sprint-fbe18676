@@ -7,10 +7,11 @@ working directory.
 
 import os
 
-LINE = (
-    "My quantum computer asked for a day off \u2014 it's been working in "
-    "every universe at once, and it's tired in all of them."
-)
+PARTS = [
+    "My quantum computer asked for a day off \u2014 it's been working in ",
+    "every universe at once, and it's tired in all of them.",
+]
+LINE = "".join(PARTS)
 
 
 def main() -> None:
